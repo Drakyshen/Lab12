@@ -126,3 +126,61 @@ footer {
 		width: 100%;
 	}
 }
+/* Сторінка команд Git */
+
+.git-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	align-items: start;
+	gap: 20px;
+	padding: 30px;
+}
+
+.git-column {
+	background-color: white;
+	border: 1px solid #cccccc;
+	border-radius: 5px;
+	padding: 20px;
+	min-width: 0;
+}
+
+.git-column h2 {
+	background-color: #34495e;
+	color: white;
+	padding: 12px;
+	margin-top: 0;
+	font-size: 20px;
+}
+
+.git-column p {
+	margin-bottom: 5px;
+	font-size: 15px;
+}
+
+.git-column code {
+	display: block;
+	background-color: #eeeeee;
+	color: #c0392b;
+	padding: 8px;
+	border-radius: 4px;
+	overflow-wrap: anywhere;
+}
+
+.git-column a {
+	color: #2980b9;
+}
+
+/* Адаптивність сторінки Git */
+
+@media (max-width: 950px) {
+	.git-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 600px) {
+	.git-container {
+		grid-template-columns: 1fr;
+		padding: 15px;
+	}
+}
